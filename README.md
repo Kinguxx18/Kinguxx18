@@ -75,7 +75,6 @@ Coffee, running, a healthy lifestyle and the occasional game.
 ## 📫 Let's connect
 
 💼 [LinkedIn](https://www.linkedin.com/in/jeramy-mairena/)<br/>
-🐙 [GitHub](https://github.com/Kinguxx18)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3D1F7A,50:2D1457,100:1A0B2E&height=110&section=footer" alt="Footer" width="100%" />
