@@ -18,6 +18,24 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0B2E,100:3D1F7A&height=3" width="100%" alt="" />
 
+## 💼 Experience
+
+### Full Stack Web Developer · OM Agency
+
+<p>
+  <img src="https://img.shields.io/badge/Oct_2023_--_Present-3D1F7A?style=for-the-badge" alt="Oct 2023 - Present" />
+</p>
+
+- 🎨 **Front end:** design and build dynamic user interfaces with Angular, React, TypeScript, HTML and CSS.
+- ⚙️ **APIs:** develop and optimize RESTful APIs with C# and ASP.NET Core.
+- 🗄️ **Data:** manage SQL databases and migrations with Entity Framework Core.
+- 🔁 **Delivery:** collaborate with development teams through Git/GitHub and CI/CD pipelines.
+- ☁️ **Cloud:** foundational knowledge of deploying software environments on AWS and Azure.
+- 🤖 **AI workflows:** foundational knowledge of Claude Skills, MCPs and Workflows.
+- 🤝 **Teamwork:** work within Agile Scrum and Kanban teams.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0B2E,100:3D1F7A&height=3" width="100%" alt="" />
+
 ## 🛠️ Tech stack
 
 **Front End**
@@ -62,6 +80,16 @@
   <img src="https://img.shields.io/badge/Claude-1A0B2E?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
   <img src="https://img.shields.io/badge/OOP-1A0B2E?style=for-the-badge" alt="OOP" />
   <img src="https://img.shields.io/badge/Agile-1A0B2E?style=for-the-badge" alt="Agile" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0B2E,100:3D1F7A&height=3" width="100%" alt="" />
+
+## 🎓 Education
+
+<p>
+  <img src="https://img.shields.io/badge/2025_--_2026-3D1F7A?style=flat-square" alt="2025 - 2026" /> <b>Full Stack Web Developer</b> · Code Minds, Costa Rica<br/>
+  <img src="https://img.shields.io/badge/2024_--_2025-3D1F7A?style=flat-square" alt="2024 - 2025" /> <b>CCNA Networking / Cybersecurity Studies</b> · Universidad Fidélitas, Costa Rica<br/>
+  <img src="https://img.shields.io/badge/2021_--_2023-3D1F7A?style=flat-square" alt="2021 - 2023" /> <b>Computer Engineering studies</b> · TEC, Costa Rica
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0B2E,100:3D1F7A&height=3" width="100%" alt="" />
