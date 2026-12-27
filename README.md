@@ -7,11 +7,6 @@
 </p>
 
 <p align="center">
-  Developer focused on building functional, well-structured web applications —<br/>
-  from the UI down to the API and the database.
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/jeramy-mairena/"><img src="https://img.shields.io/badge/LinkedIn-1A0B2E?style=for-the-badge&logo=linkedin&logoColor=6F93FF" alt="LinkedIn" /></a>
   <a href="https://github.com/Kinguxx18"><img src="https://img.shields.io/badge/GitHub-1A0B2E?style=for-the-badge&logo=github&logoColor=8F4DFF" alt="GitHub" /></a>
 </p>
